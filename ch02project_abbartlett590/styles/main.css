@@ -1,0 +1,50 @@
+/* Aaron Bartlett - 02/04/2026 */
+
+/* h1 styling */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 3em;
+}
+
+/* class styling */
+.sample-class {
+    color: #3366ff;
+}
+
+/* footer styling */
+#footer {
+    font-size: 0.9em;
+}
+/* Navigation background */
+nav ul {
+    background-color: #e0e0e0;
+    padding: 10px;
+}
+
+/* Remove bullets + hover effect */
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+nav ul li:hover {
+    background-color: #cccccc;
+}
+
+/* Link styling */
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333333;
+}
+
+/* Table even rows */
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Bordered image class */
+.bordered-image {
+    border: 3px solid #444;
+}
